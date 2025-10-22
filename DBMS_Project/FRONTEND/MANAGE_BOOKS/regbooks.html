@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>All Registered Books</title>
+    <link rel="stylesheet" href="../bootstrap-4.4.1/css/bootstrap.min.css">
+    <script src="../bootstrap-4.4.1/js/juqery_latest.js"></script>
+    <script src="../bootstrap-4.4.1/js/bootstrap.min.js"></script>
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="admin_dashboard.html">Library Management System (LMS)</a>
+            <span class="text-white ml-3"><strong>Welcome: Admin Name</strong></span>
+            <span class="text-white ml-3"><strong>Email: admin@example.com</strong></span>
+            <ul class="navbar-nav ml-auto">
+                <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle" data-toggle="dropdown" href="#">My Profile</a>
+                    <div class="dropdown-menu">
+                        <a class="dropdown-item" href="#">View Profile</a>
+                        <div class="dropdown-divider"></div>
+                        <a class="dropdown-item" href="#">Edit Profile</a>
+                        <div class="dropdown-divider"></div>
+                        <a class="dropdown-item" href="change_password.html">Change Password</a>
+                    </div>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="../logout.html">Logout</a>
+                </li>
+            </ul>
+        </div>
+    </nav>
+
+    <center>
+        <h4 class="mt-4">Registered Books Detail</h4>
+    </center>
+
+    <div class="row mt-4">
+        <div class="col-md-2"></div>
+        <div class="col-md-8">
+            <table class="table table-bordered table-hover text-center">
+                <thead>
+                    <tr>
+                        <th>Name</th>
+                        <th>Author</th>
+                        <th>Price</th>
+                        <th>Number</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Book 1</td>
+                        <td>Author A</td>
+                        <td>499</td>
+                        <td>101</td>
+                    </tr>
+                    <tr>
+                        <td>Book 2</td>
+                        <td>Author B</td>
+                        <td>350</td>
+                        <td>102</td>
+                    </tr>
+                    <tr>
+                        <td>Book 3</td>
+                        <td>Author C</td>
+                        <td>275</td>
+                        <td>103</td>
+                    </tr>
+                    <!-- Add more rows as needed -->
+                </tbody>
+            </table>
+        </div>
+        <div class="col-md-2"></div>
+    </div>
+</body>
+</html>

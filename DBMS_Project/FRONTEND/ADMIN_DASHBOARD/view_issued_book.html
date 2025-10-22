@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Issued Books</title>
+  <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.4.1/css/bootstrap.min.css">
+  <style>
+    body {
+      background-color: #f7f9fc;
+      font-family: Arial, sans-serif;
+    }
+    .navbar-brand {
+      font-weight: bold;
+    }
+    marquee {
+      color: #007bff;
+      font-weight: bold;
+    }
+    table {
+      background-color: white;
+    }
+    h4 {
+      font-weight: bold;
+    }
+  </style>
+</head>
+<body>
+  <!-- Navigation Bar -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+    <div class="container-fluid">
+      <a class="navbar-brand" href="#">Library Management System (LMS)</a>
+      <span class="navbar-text text-white ml-auto mr-3">
+        <strong>Welcome: Admin</strong> |
+        <strong>Email: admin@example.com</strong>
+      </span>
+      <ul class="navbar-nav">
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" id="profileDropdown" data-toggle="dropdown">
+            My Profile
+          </a>
+          <div class="dropdown-menu dropdown-menu-right">
+            <a class="dropdown-item" href="#">View Profile</a>
+            <div class="dropdown-divider"></div>
+            <a class="dropdown-item" href="#">Edit Profile</a>
+            <div class="dropdown-divider"></div>
+            <a class="dropdown-item" href="#">Change Password</a>
+          </div>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#">Logout</a>
+        </li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- Marquee -->
+  <marquee behavior="scroll" direction="left">
+    This is the Library Management System. Library opens at 8:00 AM and closes at 8:00 PM.
+  </marquee>
+
+  <!-- Main Content -->
+  <div class="container mt-4">
+    <center><h4>Issued Book's Details</h4></center><br>
+
+    <table class="table table-bordered text-center">
+      <thead class="thead-dark">
+        <tr>
+          <th>Book Name</th>
+          <th>Author</th>
+          <th>Book Number</th>
+          <th>Student Name</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Introduction to Algorithms</td>
+          <td>Thomas H. Cormen</td>
+          <td>BK001</td>
+          <td>Rupsha Das Roy</td>
+        </tr>
+        <tr>
+          <td>Data Structures in C</td>
+          <td>Reema Thareja</td>
+          <td>BK002</td>
+          <td>Arjun Mehta</td>
+        </tr>
+        <tr>
+          <td>Artificial Intelligence</td>
+          <td>Stuart Russell</td>
+          <td>BK003</td>
+          <td>Priya Sharma</td>
+        </tr>
+        <tr>
+          <td>Database System Concepts</td>
+          <td>Abraham Silberschatz</td>
+          <td>BK004</td>
+          <td>Rohit Gupta</td>
+        </tr>
+        <tr>
+          <td>Operating Systems</td>
+          <td>Galvin</td>
+          <td>BK005</td>
+          <td>Neha Verma</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <!-- Bootstrap JS -->
+  <script src="https://code.jquery.com/jquery-3.4.1.slim.min.js"></script>
+  <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.4.1/js/bootstrap.min.js"></script>
+</body>
+</html>

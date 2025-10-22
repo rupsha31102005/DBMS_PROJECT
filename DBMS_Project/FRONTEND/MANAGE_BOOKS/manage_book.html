@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Manage Books</title>
+    <link rel="stylesheet" href="../bootstrap-4.4.1/css/bootstrap.min.css">
+    <script src="../bootstrap-4.4.1/js/juqery_latest.js"></script>
+    <script src="../bootstrap-4.4.1/js/bootstrap.min.js"></script>
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="admin_dashboard.html">Library Management System (LMS)</a>
+            <span style="color:white; margin-left:20px;"><strong>Welcome: Admin Name</strong></span>
+            <span style="color:white; margin-left:20px;"><strong>Email: admin@example.com</strong></span>
+            <ul class="navbar-nav ml-auto">
+                <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle" data-toggle="dropdown" href="#">My Profile</a>
+                    <div class="dropdown-menu">
+                        <a class="dropdown-item" href="#">View Profile</a>
+                        <div class="dropdown-divider"></div>
+                        <a class="dropdown-item" href="#">Edit Profile</a>
+                        <div class="dropdown-divider"></div>
+                        <a class="dropdown-item" href="change_password.html">Change Password</a>
+                    </div>
+                </li>
+                <li class="nav-item"><a class="nav-link" href="../logout.html">Logout</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Secondary Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-light" style="background-color: #e3f2fd;">
+        <div class="container-fluid">
+            <ul class="navbar-nav mx-auto">
+                <li class="nav-item"><a class="nav-link" href="admin_dashboard.html">Dashboard</a></li>
+                <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle" data-toggle="dropdown" href="#">Books</a>
+                    <div class="dropdown-menu">
+                        <a class="dropdown-item" href="add_book.html">Add New Book</a>
+                        <div class="dropdown-divider"></div>
+                        <a class="dropdown-item" href="manage_book.html">Manage Books</a>
+                    </div>
+                </li>
+                <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle" data-toggle="dropdown" href="#">Category</a>
+                    <div class="dropdown-menu">
+                        <a class="dropdown-item" href="add_cat.html">Add New Category</a>
+                        <div class="dropdown-divider"></div>
+                        <a class="dropdown-item" href="manage_cat.html">Manage Category</a>
+                    </div>
+                </li>
+                <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle" data-toggle="dropdown" href="#">Authors</a>
+                    <div class="dropdown-menu">
+                        <a class="dropdown-item" href="add_author.html">Add New Author</a>
+                        <div class="dropdown-divider"></div>
+                        <a class="dropdown-item" href="manage_author.html">Manage Author</a>
+                    </div>
+                </li>
+                <li class="nav-item"><a class="nav-link" href="issue_book.html">Issue Book</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Page Content -->
+    <center><h4>Manage Books</h4><br></center>
+    <div class="row">
+        <div class="col-md-2"></div>
+        <div class="col-md-8">
+            <table class="table table-bordered table-hover">
+                <thead>
+                    <tr>
+                        <th>Name</th>
+                        <th>Author</th>
+                        <th>Category</th>
+                        <th>ISBN No.</th>
+                        <th>Price</th>
+                        <th>Action</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <!-- Example static rows -->
+                    <tr>
+                        <td>Book 1</td>
+                        <td>Author 1</td>
+                        <td>Category 1</td>
+                        <td>12345</td>
+                        <td>$100</td>
+                        <td>
+                            <button class="btn btn-sm btn-warning"><a href="edit_book.html" style="text-decoration:none;color:white;">Edit</a></button>
+                            <button class="btn btn-sm btn-danger"><a href="delete_book.html" style="text-decoration:none;color:white;">Delete</a></button>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>Book 2</td>
+                        <td>Author 2</td>
+                        <td>Category 2</td>
+                        <td>67890</td>
+                        <td>$150</td>
+                        <td>
+                            <button class="btn btn-sm btn-warning"><a href="edit_book.html" style="text-decoration:none;color:white;">Edit</a></button>
+                            <button class="btn btn-sm btn-danger"><a href="delete_book.html" style="text-decoration:none;color:white;">Delete</a></button>
+                        </td>
+                    </tr>
+                    <!-- Add more rows as needed -->
+                </tbody>
+            </table>
+        </div>
+        <div class="col-md-2"></div>
+    </div>
+</body>
+</html>

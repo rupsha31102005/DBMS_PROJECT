@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Update Profile | LMS</title>
+    <meta charset="utf-8" name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="stylesheet" type="text/css" href="bootstrap-4.4.1/css/bootstrap.min.css">
+    <script type="text/javascript" src="bootstrap-4.4.1/js/jquery_latest.js"></script>
+    <script type="text/javascript" src="bootstrap-4.4.1/js/bootstrap.min.js"></script>
+    <style>
+        body {
+            background: rgba(245, 245, 245, 0.4);
+            background-image: url("https://img.freepik.com/free-photo/abundant-collection-antique-books-wooden-shelves-generated-by-ai_188544-29660.jpg");
+            background-size: cover;
+            background-attachment: fixed;
+        }
+        .container {
+            margin-top: 50px;
+            background: rgba(245, 245, 245, 0.9);
+            padding: 30px;
+            border-radius: 10px;
+            max-width: 500px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h3 class="text-center">Update Profile</h3>
+        <form id="updateProfileForm">
+            <div class="form-group">
+                <label for="name">Full Name:</label>
+                <input type="text" class="form-control" id="name" value="John Doe" required>
+            </div>
+            <div class="form-group">
+                <label for="email">Email ID:</label>
+                <input type="email" class="form-control" id="email" value="john@example.com" required>
+            </div>
+            <div class="form-group">
+                <label for="mobile">Mobile:</label>
+                <input type="text" class="form-control" id="mobile" value="+91 9876543210" required>
+            </div>
+            <div class="form-group">
+                <label for="address">Address:</label>
+                <textarea class="form-control" id="address" required>123, Main Street, City</textarea>
+            </div>
+            <button type="submit" class="btn btn-primary btn-block">Update</button>
+        </form>
+    </div>
+
+    <script>
+        document.getElementById('updateProfileForm').addEventListener('submit', function(e){
+            e.preventDefault();
+
+            // Simulate updating the profile
+            const updatedData = {
+                name: document.getElementById('name').value,
+                email: document.getElementById('email').value,
+                mobile: document.getElementById('mobile').value,
+                address: document.getElementById('address').value
+            };
+
+            console.log("Updated Profile Data:", updatedData); // For debugging
+
+            alert("Updated successfully...");
+            // Redirect to dashboard
+            window.location.href = "user_dashboard.html";
+        });
+    </script>
+</body>
+</html>

@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" name="viewport" content="width=device-width, initial-scale=1">
+    <title>Admin Dashboard | LMS</title>
+    <link rel="stylesheet" href="bootstrap-4.4.1/css/bootstrap.min.css">
+    <script src="bootstrap-4.4.1/js/jquery_latest.js"></script>
+    <script src="bootstrap-4.4.1/js/bootstrap.min.js"></script>
+    <style>
+        body {
+            background-color: #f8f9fa;
+            background-image: url("https://img.freepik.com/free-photo/antique-bookshelf-library-room-generated-by-ai_188544-28752.jpg");
+            background-size: cover;
+            background-attachment: fixed;
+        }
+        .card {
+            margin-bottom: 30px;
+            border-radius: 10px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        nav.navbar {
+            box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+        }
+    </style>
+</head>
+<body>
+    <!-- Top Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="#">Library Management System (LMS)</a>
+            <span class="navbar-text text-white ml-auto mr-3"><strong>Welcome: Admin</strong></span>
+            <span class="navbar-text text-white mr-3"><strong>Email: admin@lms.com</strong></span>
+            <ul class="navbar-nav ml-auto">
+                <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle" data-toggle="dropdown" href="#">My Profile</a>
+                    <div class="dropdown-menu">
+                        <a class="dropdown-item" href="#">View Profile</a>
+                        <div class="dropdown-divider"></div>
+                        <a class="dropdown-item" href="#">Edit Profile</a>
+                        <div class="dropdown-divider"></div>
+                        <a class="dropdown-item" href="#">Change Password</a>
+                    </div>
+                </li>
+                <li class="nav-item"><a class="nav-link" href="#">Logout</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Secondary Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-light" style="background-color: #e3f2fd">
+        <div class="container-fluid">
+            <ul class="navbar-nav">
+                <li class="nav-item"><a class="nav-link" href="#">Dashboard</a></li>
+                <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle" data-toggle="dropdown" href="#">Books</a>
+                    <div class="dropdown-menu">
+                        <a class="dropdown-item" href="#">Add New Book</a>
+                        <div class="dropdown-divider"></div>
+                        <a class="dropdown-item" href="#">Manage Books</a>
+                    </div>
+                </li>
+                <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle" data-toggle="dropdown" href="#">Category</a>
+                    <div class="dropdown-menu">
+                        <a class="dropdown-item" href="#">Add New Category</a>
+                        <div class="dropdown-divider"></div>
+                        <a class="dropdown-item" href="#">Manage Category</a>
+                    </div>
+                </li>
+                <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle" data-toggle="dropdown" href="#">Authors</a>
+                    <div class="dropdown-menu">
+                        <a class="dropdown-item" href="#">Add New Author</a>
+                        <div class="dropdown-divider"></div>
+                        <a class="dropdown-item" href="#">Manage Author</a>
+                    </div>
+                </li>
+                <li class="nav-item"><a class="nav-link" href="#">Issue Book</a></li>
+            </ul>
+        </div>
+    </nav><br>
+
+    <!-- Cards Section -->
+    <div class="container">
+        <div class="row text-center">
+            <div class="col-md-3">
+                <div class="card bg-light">
+                    <div class="card-header">Registered Users</div>
+                    <div class="card-body">
+                        <p class="card-text">No. of total users: <strong id="userCount"></strong></p>
+                        <a class="btn btn-danger" href="#" target="_blank">View Registered Users</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-3">
+                <div class="card bg-light">
+                    <div class="card-header">Total Books</div>
+                    <div class="card-body">
+                        <p class="card-text">No. of books available: <strong id="bookCount"></strong></p>
+                        <a class="btn btn-success" href="#" target="_blank">View All Books</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-3">
+                <div class="card bg-light">
+                    <div class="card-header">Book Categories</div>
+                    <div class="card-body">
+                        <p class="card-text">No. of categories: <strong id="categoryCount"></strong></p>
+                        <a class="btn btn-warning" href="#" target="_blank">View Categories</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-3">
+                <div class="card bg-light">
+                    <div class="card-header">Authors</div>
+                    <div class="card-body">
+                        <p class="card-text">No. of authors: <strong id="authorCount"></strong></p>
+                        <a class="btn btn-primary" href="#" target="_blank">View Authors</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <br>
+
+        <div class="row text-center">
+            <div class="col-md-3">
+                <div class="card bg-light">
+                    <div class="card-header">Issued Books</div>
+                    <div class="card-body">
+                        <p class="card-text">No. of books issued: <strong id="issuedCount"></strong></p>
+                        <a class="btn btn-success" href="#" target="_blank">View Issued Books</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- JavaScript to simulate backend -->
+    <script>
+        // Fake data (simulating PHP backend counts)
+        const dashboardData = {
+            userCount: 126,
+            bookCount: 540,
+            categoryCount: 20,
+            authorCount: 45,
+            issuedCount: 87
+        };
+
+        // Display data dynamically
+        document.getElementById("userCount").innerText = dashboardData.userCount;
+        document.getElementById("bookCount").innerText = dashboardData.bookCount;
+        document.getElementById("categoryCount").innerText = dashboardData.categoryCount;
+        document.getElementById("authorCount").innerText = dashboardData.authorCount;
+        document.getElementById("issuedCount").innerText = dashboardData.issuedCount;
+    </script>
+</body>
+</html>

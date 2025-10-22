@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Update Admin Details</title>
+    <meta charset="utf-8" name="viewport" content="width=device-width, initial-scale=1">
+
+    <!-- Bootstrap CSS -->
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.4.1/css/bootstrap.min.css">
+
+    <!-- JS -->
+    <script src="https://code.jquery.com/jquery-3.4.1.slim.min.js"></script>
+    <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.4.1/js/bootstrap.min.js"></script>
+
+    <script>
+        // Simulated update function (no database)
+        function updateAdmin(event) {
+            event.preventDefault(); // Prevent form refresh
+
+            // Get values from form inputs
+            let name = document.getElementById("name").value;
+            let email = document.getElementById("email").value;
+            let mobile = document.getElementById("mobile").value;
+
+            if (name === "" || email === "" || mobile === "") {
+                alert("Please fill all fields before updating!");
+                return;
+            }
+
+            // Simulate success message like PHP
+            alert("Updated successfully...");
+            window.location.href = "admin_dashboard.html"; // redirect simulation
+        }
+    </script>
+</head>
+
+<body>
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="#">Library Management System (LMS)</a>
+            <span class="navbar-text text-white ml-3"><strong>Welcome: Admin</strong></span>
+            <span class="navbar-text text-white ml-3"><strong>Email: admin@example.com</strong></span>
+        </div>
+    </nav>
+
+    <br>
+    <marquee>This is a Library Management System. Library opens at 8:00 AM and closes at 8:00 PM.</marquee>
+    <br><br>
+
+    <center><h4>Update Admin Details</h4><br></center>
+
+    <div class="row">
+        <div class="col-md-4"></div>
+        
+        <div class="col-md-4">
+            <form onsubmit="updateAdmin(event)">
+                <div class="form-group">
+                    <label for="name">Name:</label>
+                    <input type="text" class="form-control" id="name" placeholder="Enter Name">
+                </div>
+                <div class="form-group">
+                    <label for="email">Email:</label>
+                    <input type="email" class="form-control" id="email" placeholder="Enter Email">
+                </div>
+                <div class="form-group">
+                    <label for="mobile">Mobile:</label>
+                    <input type="text" class="form-control" id="mobile" placeholder="Enter Mobile Number">
+                </div>
+                <button type="submit" class="btn btn-primary btn-block">Update</button>
+            </form>
+        </div>
+
+        <div class="col-md-4"></div>
+    </div>
+</body>
+</html>
